@@ -1,5 +1,9 @@
 # Vector Fault v2
 
+[click link play](https://lukesamuel2607-cmyk.github.io/ship-fiting-thing-v2/)
+
+Browser controls: **B** for free fire and **D** for a duel. Click the game once to start.
+
 Vector Fault v2 is a 3D spacecraft combat game with manual thrusters and detachable parts. Sixteen independent jets control translation, pitch, yaw, and roll. If a booster comes off, its four switches go dead and the remaining jets act around a different center of mass.
 
 ![Chase view tracking a detached booster in free fire](flight.png)

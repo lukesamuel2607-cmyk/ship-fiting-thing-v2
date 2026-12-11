@@ -36,8 +36,8 @@ class Game:
             self.overlay = 'pause'
         elif event.type == pg.KEYDOWN:
             key = event.key
-            if key in (pg.K_F1, pg.K_F2):
-                self.reset(key == pg.K_F2)
+            if key in (pg.K_F1, pg.K_F2, pg.K_d, pg.K_b):
+                self.reset(key in (pg.K_F2, pg.K_b))
             elif key == pg.K_RETURN and self.overlay == 'intro':
                 self.reset(True)
             elif key == pg.K_r and self.overlay != 'intro':
